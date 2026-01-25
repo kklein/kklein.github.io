@@ -2,10 +2,13 @@ baseURL = 'https://kevinkle.in/'
 languageCode = 'en-us'
 title = 'Blog'
 theme = "archie"
-paginate = 50
 copyright = "© Kevin Klein"
 staticDir = "static"
 googleAnalytics = "G-SGRSG6Y0WX"
+
+[pagination]
+pagerSize = 50
+
 
 [params]
 favicon = "img/favicon.ico"
