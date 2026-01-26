@@ -27,6 +27,11 @@ name = "Twitter"
 icon = "twitter"
 url = "https://twitter.com/kevkle"
 
+[[params.social]]
+name = "Bluesky"
+icon = "bluesky"
+url = "https://bsky.app/profile/kevkle.bsky.social"
+
 [[menu.main]]
 name = "Hello"
 url = "/about"
