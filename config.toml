@@ -9,9 +9,13 @@ googleAnalytics = "G-SGRSG6Y0WX"
 [pagination]
 pagerSize = 50
 
-
 [params]
 favicon = "img/favicon.ico"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
 
 [[params.social]]
 name = "GitHub"
