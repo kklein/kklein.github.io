@@ -4,7 +4,9 @@ title = 'Blog'
 theme = "archie"
 copyright = "© Kevin Klein"
 staticDir = "static"
-googleAnalytics = "G-SGRSG6Y0WX"
+
+[services.googleAnalytics]
+id = "G-SGRSG6Y0WX"
 
 [pagination]
 pagerSize = 50
