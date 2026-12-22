@@ -5,8 +5,7 @@ comments: false
 description: This is a really cool post, please read it.
 tags: [thoughts]
 katex: False
-params:
-  published: false
+draft: true
 ---
 
 I once added a P.S. to a post card with a poem of mine:
