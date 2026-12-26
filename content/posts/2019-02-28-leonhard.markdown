@@ -19,14 +19,14 @@ ssh your_nethz@login.leonhard.ethz.ch
 You will find yourself in your personal home directory right away.
 
 # Conda
-You can install python packages to your personal environment [via pip](https://scicomp.ethz.ch/wiki/Python#Installing_a_Python_package.2C_using_PIP). In many cases, you might favor working with conda for managing virtual environments, resolving dependencies and installing packages. Conda is not installed by the default. You can download an installer, e.g. minicanoda and run it.
+You can install python packages to your personal environment [via pip](https://scicomp.ethz.ch/wiki/Python#Installing_a_Python_package.2C_using_PIP). In many cases, you might favor working with conda for managing virtual environments, resolving dependencies and installing packages. Conda is not installed by the default. You can download an installer, e.g. miniconda and run it.
 
 ```shell
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-Once installed, in order to be able to invoke conda from the command like, you want to add it to your bashrc file. Given that you installed conda in `$HOME`, add the following line to `~/.bashrc`:
+Once installed, in order to be able to invoke conda from the command line, you want to add it to your bashrc file. Given that you installed conda in `$HOME`, add the following line to `~/.bashrc`:
 
 ```shell
 source $HOME/miniconda3/bin/activate
@@ -45,7 +45,7 @@ conda activate myenvironment
 ```
 
 # Submission system
-An activated enviroment will automatically be picked up by the submission system. In other words, you activate the environment in you own bash terminal, and can then run your python scripts by submitting `python script.py`.
+An activated environment will automatically be picked up by the submission system. In other words, you activate the environment in your own bash terminal, and can then run your python scripts by submitting `python script.py`.
 
 For cpu usage run:
 

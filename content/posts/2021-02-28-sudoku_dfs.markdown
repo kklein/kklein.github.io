@@ -16,7 +16,7 @@ Depth-first search or DFS implies (at least) two things:
 * a graph, or rather, a tree
 * a search
 
-This bares the question: What's the tree and what are we searching for?
+This bears the question: What's the tree and what are we searching for?
 
 # The tree
 
@@ -29,7 +29,7 @@ In order to answer to that question, we must take the Sudoku rules into consider
 * Only integers from 1 to 9 can be used.
 * None of these integers may occur twice in the same row, column or square (only considering the 9 non-overlapping 3x3 squares)
 
-With that in mind, starting from a given node S, i.e. a state of the board, S's children could consist of derived states which have one S's empty cells filled with a digit that conforms to aforementioned rules.
+With that in mind, starting from a given node S, i.e. a state of the board, S's children could consist of derived states which have one of S's empty cells filled with a digit that conforms to aforementioned rules.
 
 The immediate application of these rules can be thought of as a trivial form of 'pruning', getting rid of all states that are already clearly not promising early on in the tree.
 
@@ -51,7 +51,7 @@ state of the board consistent with Sudoku rules, we may now focus on Sudoku's ac
 
 Hence, in this tree, we look for a node whose state of the board comes without empty cells.
 
-Moreover, we know that every suitable Sudoku puzzle comes with a unique solution, hence we must not care for distinguishing between several nodes statisfying this constraint.
+Moreover, we know that every suitable Sudoku puzzle comes with a unique solution, hence we must not care for distinguishing between several nodes satisfying this constraint.
 
 As a side note, this problem can clearly also be tackled with breadth-first search. The latter's usual appeal of finding the shortest path is not relevant in this particular application since all chains of actions arriving at the solution are of equal length: the number of empty cells.
 
@@ -124,7 +124,7 @@ def is_valid_board(board):
 
 So now we're able to tell whether a given board satisfies the Sudoku conditions - sweet!
 
-As previously mentioned, our transitions from state to state rely on trying out different candidates for the _next_ empty cell. Remember the we defined 'next' with regards to a left-to-right, top-to-bottom scan: 
+As previously mentioned, our transitions from state to state rely on trying out different candidates for the _next_ empty cell. Remember that we defined 'next' with regards to a left-to-right, top-to-bottom scan: 
 
 ```python
 def get_next_empty_cell_indices(board):

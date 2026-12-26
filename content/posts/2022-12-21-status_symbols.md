@@ -15,7 +15,7 @@ While the Cambridge dictionary restricts status symbols to possessions, wikipedi
 
 > a visible, external symbol of one's social position, an indicator of economic or social status
 
-I'll side with the latter. This, of course, bears the questions of what social status actually is, which I will, of course, eschew.
+I'll side with the latter. This, of course, bears the question of what social status actually is, which I will, of course, eschew.
 
 Rather, a list of indicators I believe to have perceived with regards to social status:
 
@@ -28,7 +28,7 @@ Rather, a list of indicators I believe to have perceived with regards to social 
 * Defaulting to English books while reading non-English works in their original language
 * Wearing premium clothes which 'fit' perfectly, yet are worn out - they might even have holes
 * Commuting by bike
-* Social capital in the form of diversity: Ethnicities, religions, professions (lawyers, musicians, galerists, fashion people, ballet dancers, construction workers, wood workers, cheese mongers, ...)
+* Social capital in the form of diversity: Ethnicities, religions, professions (lawyers, musicians, gallerists, fashion people, ballet dancers, construction workers, wood workers, cheese mongers, ...)
 * Only having glass bottles at home
 * Having a worn out passport
 * Rimowa suitcases

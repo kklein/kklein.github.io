@@ -11,12 +11,12 @@ katex: True
 
 # Motivation
 
-Assume you are working with a decision tree which as been constructed by a learning
+Assume you are working with a decision tree which has been constructed by a learning
 algorithm. Further assume that some of the leaves are relevant while others aren't.
 For example, it could be that the outcome modeled in leaves corresponds to the probability
 of a successful surgery. In order to use this model for prediction/inference in production,
 one might imagine stripping all of its unnecessary parts. To be concrete, all
-of the leaves with a success probability which is no sufficiently high become irrelevant:
+of the leaves with a success probability which is not sufficiently high become irrelevant:
 the applicant might define a threshold, e.g. 80%, and not carry out a surgery below
 that probability. In this case, the applicant doesn't care whether the prediction was
 50% or 30% - just below 80%.
@@ -34,7 +34,7 @@ inner node splitting on hypertension. Yet, the node splitting on weight is neces
 though one of its direct descendant leaves is not necessary.
 
 This bears the question: If some leaves are not necessary, how many of all available inner
-nodes will are necessary?
+nodes are necessary?
 
 # Problem formulation
 
@@ -52,7 +52,7 @@ Let us first recall that $\Pr[\text{leaf is kept}] = q$.
 
 Then, we can ask the question of how likely it is that an arbitrary inner node
 of depth $i$ will be kept. We observe that it will be kept if at least one
-if its descendant leaves will be kept. Conversely, it will not be kept if
+of its descendant leaves will be kept. Conversely, it will not be kept if
 all of its descendant leaves will not be kept.
 
 $$\begin{aligned} \Pr[\text{given inner node necessary}] 
@@ -101,7 +101,7 @@ from before we therefore pose that
 
 $$a_d := \frac{\sum_{i=0}^{d-1} 2^i(1 - q)^{2^{d-i}}}{2^d -1}$$
 
-If we instantiate this series for a couple of indices, we might be able guess a
+If we instantiate this series for a couple of indices, we might be able to guess a
 recursive form:
 
 $$\begin{aligned}

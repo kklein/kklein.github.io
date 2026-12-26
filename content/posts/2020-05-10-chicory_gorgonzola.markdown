@@ -10,7 +10,7 @@ tags: [recipe]
 There's just something great about caramelized chicory. While
 I've often got there by covering it in honey and balsamic vinegar, I
 was inclined to look for a similar effect with actual grapes. In
-additional to the lovely interplay of bitterness and sweetness, there
+addition to the lovely interplay of bitterness and sweetness, there
 is something light about the acidity of the grapes.
 
 I figured that caramelized onions would only enhance this interplay
@@ -36,7 +36,7 @@ a sharpness in taste that pleasantly surprises.
 - some chili flakes
 - 50g of Grana Padano
 - 2 tbsp of honey
-- 750 of rigatoni
+- 750g of rigatoni
 
 
 ## Method

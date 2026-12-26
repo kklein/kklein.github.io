@@ -75,7 +75,7 @@ heart rate and pace data.
 
 ![heart rates](/imgs/2021_running/2021_heart_rates.png)
 
-"Something, something negatives results", right?
+"Something, something negative results", right?
 
 Code for the analyses based on my calendar data can be found [here](https://github.com/kklein/gcal-analysis). Code for the heart rate analysis based on the Strava API
 can be found [here](https://github.com/kklein/strava).

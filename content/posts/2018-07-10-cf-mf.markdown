@@ -14,7 +14,7 @@ tags: [tech, math]
 <!--#### The Task, for real-->
 We are given a set of tuples representing user-movie ratings, \\(\\mathcal{R} = \\{(i,j,r)\\}\\), where \\(i\\) is the user index, \\(j\\) is the movie index and \\(r \in [0, \\dots, 5]\\) the rating.
 In the most common scenarios, only a fraction of all user-movie pairs are rated, hence we can talk about _sparse_ data.
-In other words, most users have only rated a few movies. Now we want to obtain sensible predictions for movies a user has not rated. I leave drawing to picture as to why this is super relevant in many use cases to your imagination. Note that we only have this explicit feedback from users and don't have any context knowledge about the users or movies. We can only leverage ratings from other users to build predictions. This is called collaborative filtering.
+In other words, most users have only rated a few movies. Now we want to obtain sensible predictions for movies a user has not rated. I leave drawing a picture as to why this is super relevant in many use cases to your imagination. Note that we only have this explicit feedback from users and don't have any context knowledge about the users or movies. We can only leverage ratings from other users to build predictions. This is called collaborative filtering.
 
 #### Why plain 'looking at similar users' won't work
 In order to predict \\(\\hat{r_{ij}}\\), one might come up with the idea of looking for a user \\(i'\\) with a rating history that was _close_ or _similar_ to that of user \\(i\\) and see how those users rated movie \\(j\\). One often refers to this as 'Neighborhood' methods.
@@ -102,7 +102,7 @@ Therefore our overall process is to shuffle the training set, iterate over indiv
 Note that this approach still requires initialization of \\(P\\) and \\(Q\\) to begin with. I think a fairly conventional approach is to initialize them with random numbers from \\([0,1]\\). For my purposes, it has worked well to initialize them via aforementioned SVD.
 
 #### Updates
-Note that the loss function is not convex in the tuple \\((P, Q)\\), hence it we will most likely not minimize it but get stuck in a local minimum. We hope that this local minimum is good enough. Upon investigating rating \\((i,j,r)\\), updates will be of the following [form](https://en.wikipedia.org/wiki/Gradient_descent) :
+Note that the loss function is not convex in the tuple \\((P, Q)\\), hence we will most likely not minimize it but get stuck in a local minimum. We hope that this local minimum is good enough. Upon investigating rating \\((i,j,r)\\), updates will be of the following [form](https://en.wikipedia.org/wiki/Gradient_descent) :
 \\[q_i \\leftarrow q_i - \\eta \\frac{\\partial \\mathcal{L_{i,j}}}{\\partial p_i}\\]
 \\[\\frac{\\partial \\mathcal{L_{i,j}}}{\\partial p_i} = 2(r - r_{ij})(-q_j) + 2 \\lambda p_i\\]
 Where \\(\\eta\\) corresponds to our learning rate, e.g. fixed at \\(10^{-3}\\) or adapted along the way.

@@ -44,7 +44,7 @@ water being drained from them. I would recommend letting them drain for at least
 mile, you can pat them dry every now and then.
 
 Dice the onions and start sauteing in olive oil on medium heat. Finely dice the garlic. Once the onions start becoming translucent,
-add the garlic. Once the garlic starts taking some color, add the fennel seeds. Once they are fragrant, add a dash of red wine as well
+add the garlic. Once the garlic starts taking some color, add the fennel seeds. Once they are fragrant, add a dash of red wine as well as
 some roughly chopped capers.
 
 Roughly chop the sundried tomatoes and artichokes and add them to the mix. Let them sauté[^0] for a moment and then add the tinned tomatoes.
@@ -54,7 +54,7 @@ want to add some water every now and then. Season, all the while anticipating th
 
 Once the eggplants have lost some water, start frying them. In order to do so, bring (at least) a pan with some frying oil (e.g. peanut oil)
 to medium heat. Make sure to make every slice of eggplant go through a bath of flour just before adding it to the pan. Also, make sure
-to make sure there are no excessive amounts of flour remaining on the eggplant slice - best lightly tap it before going into the pan. If you
+there are no excessive amounts of flour remaining on the eggplant slice - best lightly tap it before going into the pan. If you
 flour your eggplant ahead of time, it might become soggy.
 
 Pat off the excess oil of every fried eggplant slice with kitchen paper.

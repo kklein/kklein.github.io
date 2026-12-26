@@ -8,13 +8,13 @@ description: I explored OpenAI's gym library to model Sudoku as a Reinforcement 
 tags: [math, tech]
 ---
 
-Previously, I've outlined some ideas on how to solve Suduko puzzles. One revolved around [depth-first search in trees](http://kevinkle.in/jekyll/update/2021/02/28/Sudoku_dfs.html), one around [linear programming](http://kevinkle.in/jekyll/update/2021/03/14/Sudoku_lp.html). This time I tried my luck with a more adventurous, data-driven approach: Reinforcement Learning. First things first: the approach only works well for 4x4 grids - not for the typical 9x9. Please note that the approached subsequently outlined couldn't be further from a recommendable approach to solving Sudoku puzzles. Rather, it is a curious exercise concerned with using the tool of Reinforcement Learning, arguable somewhat artificially, for solving particularly easy Sudoku puzzles.
+Previously, I've outlined some ideas on how to solve Sudoku puzzles. One revolved around [depth-first search in trees](http://kevinkle.in/jekyll/update/2021/02/28/Sudoku_dfs.html), one around [linear programming](http://kevinkle.in/jekyll/update/2021/03/14/Sudoku_lp.html). This time I tried my luck with a more adventurous, data-driven approach: Reinforcement Learning. First things first: the approach only works well for 4x4 grids - not for the typical 9x9. Please note that the approach subsequently outlined couldn't be further from a recommendable approach to solving Sudoku puzzles. Rather, it is a curious exercise concerned with using the tool of Reinforcement Learning, arguably somewhat artificially, for solving particularly easy Sudoku puzzles.
 
 ## Overview
 
 In [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning), an agent is placed in an environment. Given a state, the agent can choose from a set of actions - to which the environment will 'respond' with a 'reward' as well as a new 'state'. By trying out many combinations of states and actions and observing the resulting rewards, the agent can hopefully learn which actions make sense, when.
 
-Since the notions of agent, state, reward are of a very general nature, one needs to define what they mean to represent concretely in a Reinforcement Learning application. This is were [OpenAI's gym](https://gym.openai.com/) comes into play: it allows for a convenient definition and instantiation of environments. These environments complying with gym's universal interface comes with the advantage of being able to plug a wide variety of Machine Learning models into this environment without much hassle. Put differently: gym defines an interface which, if we adhere to it, allows us to use off-the-shelf models to train our agent.
+Since the notions of agent, state, reward are of a very general nature, one needs to define what they mean to represent concretely in a Reinforcement Learning application. This is where [OpenAI's gym](https://gym.openai.com/) comes into play: it allows for a convenient definition and instantiation of environments. These environments complying with gym's universal interface comes with the advantage of being able to plug a wide variety of Machine Learning models into this environment without much hassle. Put differently: gym defines an interface which, if we adhere to it, allows us to use off-the-shelf models to train our agent.
 
 To my surprise, I didn't stumble onto many resources and prior work when it comes to the pairing of Sudoku and Reinforcement Learning. Anav Mehta explored [some approaches](https://arxiv.org/abs/2102.06019). There were even some [gym Sudoku environments](https://github.com/artonge/gym-Sudoku) available, though I couldn't find much about how to solve, i.e. train an agent, them reliably. Since this small project was meant as an exploration of gym, rather than Reinforcement Learning in general, I refrained from investing effort on agent model training but rather just played around with the environment definition.
 
@@ -90,7 +90,7 @@ indeces = np.fromiter(
 )
 reordered_board = board[indeces, :] + 1
 ```
-Note that `range` is used with three parameters here: `start`, `stop` and `step`. Setting `step=n_blocks`, i.e. to 3, ensures that we bring together 'firsts', 'seconds' and 'thirds'. Running this and gives us a valid, 1-indexed Sudoku board:
+Note that `range` is used with three parameters here: `start`, `stop` and `step`. Setting `step=n_blocks`, i.e. to 3, ensures that we bring together 'firsts', 'seconds' and 'thirds'. Running this gives us a valid, 1-indexed Sudoku board:
 
 ```python
 [[1, 2, 3, 4, 5, 6, 7, 8, 9],
@@ -113,7 +113,7 @@ def valid_board(n_blocks: int) -> np.ndarray:
 ```
 
 # Generating random boards
-Now that we have _a_ valid board, would like to procedurally generate boards at random from a variety of boards. In order to do so we observe convenient properties of Sudoku boards:
+Now that we have _a_ valid board, we would like to procedurally generate boards at random from a variety of boards. In order to do so we observe convenient properties of Sudoku boards:
 * We can shuffle all row/columns arbitrarily within a block.
 * We can shuffle all row/column blocks arbitrarily.
 * We can apply arbitrary permutations to the digits 1 to 9.
@@ -155,7 +155,7 @@ def random_board(n_blocks: int) -> np.ndarray:
     return new_board
 ```
 
-An example looks as follow:
+An example looks as follows:
 
 ```python
 [[2, 3, 1, 8, 9, 7, 6, 4, 5],
@@ -170,7 +170,7 @@ An example looks as follow:
 ```
 
 Additionally, we can apply arbitrary permutations to the digits 1 to 9. In other words, we can have a mapping, a bijective function, from the digits of 1..9 to 1..9. A way of doing
-this is the tweak the function `valid_board` slightly from
+this is to tweak the function `valid_board` slightly from
 
 ```python
 def valid_board(n_blocks: int) -> np.ndarray:
@@ -199,7 +199,7 @@ mapping = np.random.permutation(range(9))
 board = valid_board(3, mapping)
 ```
 
-yielding, .e.g:
+yielding, e.g.:
 
 ```python
 [[2, 3, 8, 6, 9, 1, 5, 7, 4],
@@ -216,7 +216,7 @@ yielding, .e.g:
 I figure that a fairly natural question to ask at this point is how many different samples could be generated this way.
 I'm not sure about the overlap of the three permutation approaches. The number of permutations for 1 to 9 is a simple lower bound: 9!, i.e. `362_880` (or so tells me Google). We can obtain an upper bound by assuming no overlap.
 
-Let's consider the number of boards generated via row permutation. There are 3! ways of shuffling the blocks. There are 3! ways of shuffling the rows per block. This should give us (3!)^4 = 1296 different boards. Assuming we create just as many distinct board via column permutation, we obtain an upper bound of 9!(3!)^8 ~ 600 billion, i.e. ~6 * 10^11, boards.
+Let's consider the number of boards generated via row permutation. There are 3! ways of shuffling the blocks. There are 3! ways of shuffling the rows per block. This should give us (3!)^4 = 1296 different boards. Assuming we create just as many distinct boards via column permutation, we obtain an upper bound of 9!(3!)^8 ~ 600 billion, i.e. ~6 * 10^11, boards.
 
 It's been shown surprisingly recently that there are [roughly 6.671 x 10^21](http://www.afjarvis.staff.shef.ac.uk/Sudoku/Sudoku.pdf) valid boards. A bit of a stretch - to say the least - from what can be generated with the aforementioned procedure; even granting the very generous assumption of not having overlaps between permutations.
 
@@ -285,7 +285,7 @@ Note that somewhat arbitrary design decision to 'undo' the action if the hole ha
 
 ## Training and inference
 
-So far, we have only talked about the environment. As mentioned before, `gym` limits itself to the definition of an environment. The learning of an agent is delegated. I decided to use an off-the-shelf agent model from [`stable_baselines3](https://stable-baselines3.readthedocs.io/en/master/), relying on a [multi layer perceptron policy approximation](https://stable-baselines3.readthedocs.io/en/master/modules/dqn.html#stable_baselines3.dqn.MlpPolicy). The off-the-shelfness is likely a bad deal for actual performance but is indeed convenient:
+So far, we have only talked about the environment. As mentioned before, `gym` limits itself to the definition of an environment. The learning of an agent is delegated. I decided to use an off-the-shelf agent model from [`stable_baselines3`](https://stable-baselines3.readthedocs.io/en/master/), relying on a [multi layer perceptron policy approximation](https://stable-baselines3.readthedocs.io/en/master/modules/dqn.html#stable_baselines3.dqn.MlpPolicy). The off-the-shelfness is likely a bad deal for actual performance but is indeed convenient:
 
 ```python
 from stable_baselines3 import DQN

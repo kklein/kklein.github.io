@@ -33,7 +33,7 @@ Halve the chicory heads and cut out the toughest part of the stem, like so:
 
 ![](/imgs/tarte_tatin/chicory.jpg)
 
-Finely chop the garlic and pick the thyme leafs from the branches. 
+Finely chop the garlic and pick the thyme leaves from the branches. 
 
 Add some olive oil to an oven-proof pan corresponding to the size of your tarte tatin. I would roughly aim for 30cm of diameter
 Add the seeds and soon after place the chicory heads in the pan - the core facing down. Make sure the pan is well covered. Add the garlic.
@@ -41,7 +41,7 @@ Add the seeds and soon after place the chicory heads in the pan - the core facin
 Let the chicory soften in some olive oil and potentially a dash of white wine here and there. Just make sure that the
 liquid you add either evaporates or is properly absorbed. Excess liquid is the nemesis of this dish.
 
-Once you're under the impression that the chicory has already soften to some degree, add the thyme, nutmeg and a dash of honey.
+Once you're under the impression that the chicory has already softened to some degree, add the thyme, nutmeg and a dash of honey.
 
 Take the heat off and distribute bits and pieces of gorgonzola and mascarpone over the chicory. Add salt and pepper
 according to your intuition.

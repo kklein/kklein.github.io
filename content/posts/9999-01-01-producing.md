@@ -32,12 +32,12 @@ DFW, 'Pop Quiz 9', BIwHM
 > working on, and both you and the very few other fiction writers
 > you're friends with know that there is no quicker way to tie
 > yourself in knots and kill any human urgency in the thing you're
-> working on that to try to calculate ahead of time whether that thing
+> working on than to try to calculate ahead of time whether that thing
 > will be 'liked'.
 
 > Plus of course it almost always turns out that the people at the
 > party actually _didn't_ like you, for the simple reason that you
-> seemed so invent and self-conscious the whole time that they got the
+> seemed so intent and self-conscious the whole time that they got the
 > creepy subliminal feeling that you were using the party merely as
 > some sort of stage to perform on and that you barely even noticed
 > them and that you'd probably left without any idea whether you even
@@ -60,7 +60,7 @@ David Bayles & Ted Orland - Art & Fear
 > indistinguishable. Could you improve upon the Circle?
 
 > For most artists, making good art depends upon making lots of art
-> and _any_ ddevice that carries the first brushstroke to the next
+> and _any_ device that carries the first brushstroke to the next
 > blank canvas has tangible, practical value.
 
 > [...] J.S. Bach committed to writing a prelude and fugue in each of
@@ -69,7 +69,7 @@ David Bayles & Ted Orland - Art & Fear
 > Fears about artmaking fall into two families: fears about yourself,
 > and fears about your reception by others. In a general way, fears
 > about yourself prevent you from doing your _best_ work, while fears
-> about your reception by others prevent you from doing hour _own_ work.
+> about your reception by others prevent you from doing your _own_ work.
 
 
 This NYT article claims that Leonard Cohen has written up to 180

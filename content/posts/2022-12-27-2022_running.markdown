@@ -24,7 +24,7 @@ as well as in [2019](https://kevinkle.in/posts/2019-12-26-2019_running/).
 | #different kinds of exercise activities    |        |      6 |     11 |     17 |
 
 I figure I have completed my metamorphosis from a hobby runner to an aspirational jack
-of all traits, master of none. Partially, this diversifying transformation
+of all trades, master of none. Partially, this diversifying transformation
 was by design, acknowledging my dependence on running. Partially it has been fostered
 by a running injury in 2022.
 
@@ -33,7 +33,7 @@ and most importantly riding(?) the elliptical machine. I have also started(!) to
 to crawl in the pool. Much work remains to be done.
 
 In terms of sports, aforementioned injury has had an immense impact on my year 2022. This can be easily
-seen by this plot of my cumulative running distance - compared to the previous to years:
+seen by this plot of my cumulative running distance - compared to the previous two years:
 
 ![](/imgs/2022_running/cumulative_running.png)
 
@@ -47,7 +47,7 @@ youthful strengths with a tad of sadness and a tad of pride. In a way I did have
 in a way I didn't. No cramps, no stomach problem. Yet, an aching tendon. Most notably,
 this kind of run wasn't something I had been doing recently. To the contrary, I had become a disciple of the [zone 2](https://marathonhandbook.com/zone-2-training-the-science-benefits/) school of thought, usually averaging way over 6'/km.
 
-I would really like this injury not be in vain and to learn something from it. It's not clear
+I would really like this injury not to be in vain and to learn something from it. It's not clear
 to me that this is a realistic ambition, it's not clear to me to what extent the injury
 (and the prior absence of other injuries) is signal and to what extent it is noise, randomness
 , bad luck. Yet, some contenders for lessons I have come up with are the following:

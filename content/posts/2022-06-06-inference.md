@@ -51,7 +51,7 @@ Taking a step back we might look for a more general definition of the term infer
 
 > something that you can find out indirectly from what you already know
 
-This general definition aligns with both kinds of meanings encountered in the excerpts before. What differs is what one finds outs - new data points or functions/parameters - and what one already knows - observed data or functions/parameters.
+This general definition aligns with both kinds of meanings encountered in the excerpts before. What differs is what one finds out - new data points or functions/parameters - and what one already knows - observed data or functions/parameters.
 
 The references above paint a more general and all-encompassing picture. Yet, in an attempt to clearly contrast the terminologies, one might assume a supervised learning setup. In this setup, there is observed input data \\(X_{train}\\) with labels \\(y_{train}\\). This data is used to fit parameters \\(\hat{\theta}\\) or more generally a function \\(\hat{f}\\). The latter can then be used to predict labels of other data, \\(X_test\\). Given the interpretations above, the following is _a_ possible landscape of terminologies:
 
@@ -60,7 +60,7 @@ The references above paint a more general and all-encompassing picture. Yet, in 
 | Statistics            |         | Inference or estimation |                                      | Prediction              |               |
 | Machine/Deep learning |         | Training                |                                      | Inference or prediction |               |
 
-In conclusion, there are at least _some_ people working on clearly related topics using at best inconsistent, at worst contradicting terminology. In order to facilitate knowledge transfer between fields, communities and teams it might be worth considering to use less ambiguous terminology or to  least qualify the term inference, e.g. by saying 'parameter inference' - unless the meaning is rendered crystal clear by its context, even to the uninitiated reader. Communication remains hard, but a battle worth fighting. :)
+In conclusion, there are at least _some_ people working on clearly related topics using at best inconsistent, at worst contradicting terminology. In order to facilitate knowledge transfer between fields, communities and teams it might be worth considering to use less ambiguous terminology or to at least qualify the term inference, e.g. by saying 'parameter inference' - unless the meaning is rendered crystal clear by its context, even to the uninitiated reader. Communication remains hard, but a battle worth fighting. :)
 
 # What's more
 Bayesian inference typically refers to using observations, \\(x_i\\), in order to update a prior belief[^1], \\(p(\theta_{i-1})\\) to a posterior \\(p(\theta_i | x_i) \\). DeepAi provides an [example](https://deepai.org/machine-learning-glossary-and-terms/bayesian-inference).

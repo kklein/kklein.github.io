@@ -16,7 +16,7 @@ Serves 4 hungry ppl.
 # Pancake batter
 - 2 eggs
 - 1.5 cups of chopped Kimchi (most likely around 400g)
-- 2 cups of flower
+- 2 cups of flour
 - 2 cups of corn or potato starch
 - 1.5 cups of kimchi liquid
 - 12 tablespoons of water

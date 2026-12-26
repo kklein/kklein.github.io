@@ -9,7 +9,7 @@ tags: [thoughts]
 katex: False
 ---
 
-In no particular order; probably not mutually exclusive; certaintly not collectively exhaustive
+In no particular order; probably not mutually exclusive; certainly not collectively exhaustive
 
 * I seldomly ask for permission.
 * I don't care much for what time it is.

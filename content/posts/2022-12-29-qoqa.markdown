@@ -22,7 +22,7 @@ purchase or order any more of it.
 My understanding is that this type of business model can bring home advantages for
 both seller and buyer simultaneously. At the same time, it certainly also allows
 for the manipulation of potential buyer's behavior: If a user is under the impression
-that the herd one runs one way, they are biased towards running the same way. This bears the
+that the herd runs one way, they are biased towards running the same way. This bears the
 question of how QoQa could evoke the impression of the herd running one way.
 
 Two manipulative ideas came to mind: Generally inflating sales volumes as well as indicating low
@@ -37,7 +37,7 @@ product category 'Qwine':
 
 # How
 
-Since the remaining stock percentage is hidden behind the execution JavaScript, I couldn't simply
+Since the remaining stock percentage is hidden behind the execution of JavaScript, I couldn't simply
 talk to a HTTP end point to obtain a ready-to-go HTML file with all of the necessary
 content. Instead, I used [selenium](https://www.selenium.dev/) to, bluntly put, mock the
 execution of an actual browser to obtain the corresponding content of the website.
@@ -112,7 +112,7 @@ Thankfully my IP has never been blocked by QoQa. :)
 
 # Results
 
-Shown below is the evolution of remaining stock percentages per product according the QoQa's
+Shown below is the evolution of remaining stock percentages per product according to QoQa's
 website, sampled every 5 minutes. Importantly, if a product is sold out, it is no
 longer displayed, i.e. it doesn't show up at 0% stock. I scraped all of the products between
 the 25th and the 29th of December 2022.

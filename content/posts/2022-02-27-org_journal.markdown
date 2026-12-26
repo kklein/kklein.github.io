@@ -21,7 +21,7 @@ First, the dependency on the physical notebook is deterring. Sure; while one cou
 While still somewhat of a newcomer to it, I feel a lot of sympathy towards [Org Mode](https://orgmode.org/). Org Mode is a 'mode' - think of it as a configuration - for Emacs. It outputs plain text files - just as with e.g. markdown or rst. One can edit these files with any text editor - yet when using Emacs' Org Mode, the editing becomes particularly powerful.
 
 I set out to define a rudimentary Org Mode file structure for three kinds of files:
-* A template for a week - defining goals for it as well evaluating single days in retrospect.
+* A template for a week - defining goals for it as well as evaluating single days in retrospect.
 * A template for the outlook on a month.
 * A template for evaluating a month in retrospect.
 
@@ -77,7 +77,7 @@ Post-month template
 * This was challenging
 ```
 
-Note that the week template uses `PROPERTIES`. While the `PROPERTIES` are also just text, declaring them as such makes it handier to parse them later on. Furthermore, there is special support for these `PROERTIES` in Org Mode software that aren't just text editors, e.g. mobile apps.
+Note that the week template uses `PROPERTIES`. While the `PROPERTIES` are also just text, declaring them as such makes it handier to parse them later on. Furthermore, there is special support for these `PROPERTIES` in Org Mode software that aren't just text editors, e.g. mobile apps.
 
 I wrote a [script](https://github.com/kklein/org-journal/blob/main/setup.py) to apply that template to every week and month of the year. Hence `$ ls ~/org/weeks/` returns the following:
 
@@ -91,7 +91,7 @@ and similarly `$ ls ~/org/months/` returns:
 1-jan_post.org  1-jan_pre.org   10-oct_post.org 10-oct_pre.org  11-nov_post.org 11-nov_pre.org  12-dec_post.org 12-dec_pre.org  2-feb_post.org  2-feb_pre.org   3-mar_post.org  3-mar_pre.org 4-apr_post.org  4-apr_pre.org   5-jun_post.org  5-may_post.org  5-may_pre.org   6-jul_post.org  6-jun_post.org  6-jun_pre.org   7-jul_post.org  7-jul_pre.org   8-aug_post.org  8-aug_pre.org 9-sep_post.org  9-sep_pre.org
 ```
 
-Once the data is logged, a weekly file could look as follow (imagine the remaining days of the
+Once the data is logged, a weekly file could look as follows (imagine the remaining days of the
 week - I got tired creating mock data - I figure I should hire an intern for my blog):
 
 ```
@@ -130,7 +130,7 @@ In order to access - mostly reads, occasional writes - these org files in a conv
 
 ![app](/imgs/org-log/app.jpeg)
 
-So much about the data entry/collection. I think I will think more about what to actually do with that data once I have more of it. So far, I've only parsed it [orgparse](https://github.com/karlicoss/orgparse) and plotted histograms and trends. With noise as data this looks as follows:
+So much about the data entry/collection. I think I will think more about what to actually do with that data once I have more of it. So far, I've only parsed it with [orgparse](https://github.com/karlicoss/orgparse) and plotted histograms and trends. With noise as data this looks as follows:
 
 ![histograms](/imgs/org-log/histograms.png)
 

@@ -17,8 +17,8 @@ On the one hand, one could analyze technology based on those criteria and conseq
 
 Ideally, one would use the technology and very frequently, consciously reevaluate its consequences and adapt one's usage accordingly. This burden of numerous reflection and decision making, multiplied by the great amount of features we use on a daily basis seems overwhelming and unbearable to me. What I would want, is a tool that takes away some of the reflection and evaluation. It should take on the role of a beacon warning me from a likely transition from net positive to net negative consequences. Now this seems like a really ambitious expectation to me!
 
-Let's say 'good usage' of product P is a fashion of using it  that one would label _desirable_ when _consciously_ meditating on it. 'Bad usage is' otherwise.
-In general, good and bad usage are interwoven on the temporal axis, i.e. that good and bad usage can following each other in whatever possibility. I will make the simplifying assumption that one starts using P with the intention of good usage in mind. This will not hold for everything and everyone but I found that it is fairly representable of my behavior. Under that assumption, the user begins with the intention of good usage in mind, his attention will be captivated and his usage will often drift towards bad usage. In other words with diminishing returns per timestep the cost (time) remains constant per timestep. In such a scenario the task of the wished-for tool is substantially easier, it only has to spot or hint at the threshold at which the costs surpass the returns. Think of the monotonically decreasing function \\(f(t) = return(t) - cost\\) of which one tries to find its root.
+Let's say 'good usage' of product P is a fashion of using it  that one would label _desirable_ when _consciously_ meditating on it. 'Bad usage' is otherwise.
+In general, good and bad usage are interwoven on the temporal axis, i.e. that good and bad usage can follow each other in whatever possibility. I will make the simplifying assumption that one starts using P with the intention of good usage in mind. This will not hold for everything and everyone but I found that it is fairly representable of my behavior. Under that assumption, the user begins with the intention of good usage in mind, his attention will be captivated and his usage will often drift towards bad usage. In other words with diminishing returns per timestep the cost (time) remains constant per timestep. In such a scenario the task of the wished-for tool is substantially easier, it only has to spot or hint at the threshold at which the costs surpass the returns. Think of the monotonically decreasing function \\(f(t) = return(t) - cost\\) of which one tries to find its root.
 
 Even this relaxation of the problem seemed relatively ambitious and by no means do I dare think that the tool provides such a functionality. I merely think that _Time Is Money_ goes into the right direction. It has no knowledge about where your threshold lies, it tries to make querying for surpassing the threshold easier for its user.
 
@@ -28,7 +28,7 @@ For the sake of concreteness, let's have a look at the life of a visit of Facebo
 - A: Your friend Xi messaged you about something you consider relevant. You take pleasure in being in touch and reply.
 - B: Via a post of hers that landed on your news feed, you find out that Amélie's in town for a short while, which rarely happens. You message her to meet up.
 - C: Marcus' beautiful picture from Tikal, Guatemala stands apart and you wish him a great rest of his trip.
-- D: You are sucked into the whirlpool of pages, posts and videos that are just funny or interesting enough to not make you question what your current activity. In a conscious state, you would stop. You're trapped.
+- D: You are sucked into the whirlpool of pages, posts and videos that are just funny or interesting enough to not make you question what your current activity is. In a conscious state, you would stop. You're trapped.
 
 ![image-title-here](/imgs/function.png)
 
@@ -42,7 +42,7 @@ I think that many people, including myself, intuitively value their time less th
 Part of this project's motivation is for it to be open source and to do without third-party-communication.
 
 ## How it doesn't work
-System as well browser crashes can reset the storage of the counter information as well as preferences, e.g. websites and hourly wages. Even though I initially found the idea of having everything stores locally attractive, this will probably ask for cloud storage in the long run.
+System as well as browser crashes can reset the storage of the counter information as well as preferences, e.g. websites and hourly wages. Even though I initially found the idea of having everything stored locally attractive, this will probably ask for cloud storage in the long run.
 
 On a more fine-grained level, the 'accounting' is not flawless. Detecting idle times, standbys or lockings of devices are not all detectable via clean subscriber paradigms but currently also rely on hand-crafted heuristics. This bugs me quite a bit.
 

@@ -92,7 +92,7 @@ One thing must not go missing in a qualitative, mostly visual, somewhat superfic
 ![run histogram](/imgs/2020_running/run_histogram.png)
 
 Considering the wide spread both observed in the histogram as well as the plot of
-of individual runs, I'm wondering
+individual runs, I'm wondering
 
 > Are there 'classes' of runs, depending on the time of the day?
 
@@ -144,5 +144,5 @@ the trend of the similarly homogeneous 2020.
 Many thanks to Lorenz for suggestions.
 
 
-<b id="f0">[0]</b> Oh yes! This actual is a 'real life' application of a max sum sliding window
+<b id="f0">[0]</b> Oh yes! This actually is a 'real life' application of a max sum sliding window
 problem, we, programmers, have been waiting for.

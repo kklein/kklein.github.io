@@ -60,10 +60,10 @@ unit being the yearly income at year 0.
 
 {{< rawhtml >}}
 <video width="640" height="480" controls autoplay loop>
-  <source type="video/mp4" src="/imgs/creep.mp4"">
+  <source type="video/mp4" src="/imgs/creep.mp4">
   Your browser does not support the video tag.
 </video>
- {{< /rawhtml >}}3
+{{< /rawhtml >}}
 
 I would tend to think that lifestyle creep is always very expensive but sometimes justified.
 

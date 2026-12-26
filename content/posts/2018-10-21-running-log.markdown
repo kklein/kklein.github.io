@@ -19,7 +19,7 @@ I was looking for a long-term logging of information that seemed relevant in the
 
 ## Requirements
 - Data stored in a central place.
-- That place very likely to persist over the course _years_.
+- That place is very likely to persist over the course of _years_.
 - Able to express information about when I exercised, and what distance I ran if said exercise was running.
 - Convenient to read and write information on both mobile and browser.
 - Able to portray developments over time.

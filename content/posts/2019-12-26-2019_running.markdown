@@ -15,7 +15,7 @@ In bad storytelling manner let's start with the most graspable and interesting s
 | avg distance | 4.79 | 5.62 | 5.61 | 9.08 |
 | distance     |  134 |  354 |  430 |  962 |
 
-Given this lack of intuition I find it rather surprising to see the yearly distance increase more than twofold. I guess I won't complain. :) The increased average distance made me wonder: Did I only leave out shorter runs or did I actually run 'longer runs'? As an, arguably weak, proxy I looked into the 20 longest runs I had every run and investigated which year they belonged to. Turns out practically all of them stem from 2019.
+Given this lack of intuition I find it rather surprising to see the yearly distance increase more than twofold. I guess I won't complain. :) The increased average distance made me wonder: Did I only leave out shorter runs or did I actually run 'longer runs'? As an, arguably weak, proxy I looked into the 20 longest runs I had ever run and investigated which year they belonged to. Turns out practically all of them stem from 2019.
 
 ![20 longest runs](/imgs/top_runs.png)
 
@@ -36,7 +36,7 @@ Within 2019, I looked into weekly stats. It turns out that I averaged at 2.04 ru
 
 ![weekly distance histogram](/imgs/weekly_cumulative_histogram.png)
 
-While quite a few weeks came with fairly little mileage, I'm quite satisfied to see that there were only 5 weeks without running despite quite several of traveling.
+While quite a few weeks came with fairly little mileage, I'm quite satisfied to see that there were only 5 weeks without running despite several weeks of traveling.
 
 Lastly, I wondered: Are greater weekly distances more associated with how often I pulled myself together to go for a run or more associated by for how long I hung in runs? For that purpose, restricting myself to linear effects, I computed the Pearson coefficients between said metrics.
 

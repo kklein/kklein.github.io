@@ -20,7 +20,7 @@ Cut some parts of the puff pastry. I figure both rectangles and squares should w
 
 ![Folding prep](/imgs/fig_appetizers/folding.jpg) 
 
-Spread a mixture of ricotta, roughly ground black pepper, salt and ground nutmeg. Top with pieces of fig and some rocket. I later discovered that this works much better if one clump up the rocket first.
+Spread a mixture of ricotta, roughly ground black pepper, salt and ground nutmeg. Top with pieces of fig and some rocket. I later discovered that this works much better if one clumps up the rocket first.
 
 One can either try to fold them or to knit them together like a dumpling. I tried both and both worked okay. Since there is not much liquid inside, it's not important for it to be sealed.
 

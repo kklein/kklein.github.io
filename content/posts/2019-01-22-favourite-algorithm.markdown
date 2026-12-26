@@ -11,7 +11,7 @@ tags: [math]
 Appreciating the simplicity of powerful randomized algorithms comes easy to me. In the following I will try to describe a naive algorithm relying on a randomized argument. What I find particularly remarkable is that it can easily parry the critique I am so often encountered with when cherishing randomized algorithms: it can trivially be turned deterministic.
 
 ### MAX-3SAT
-Is a boolean satisfiability problem. Given a formula in 3-CNF, the goal to satisfy as many clauses as possible.
+Is a boolean satisfiability problem. Given a formula in 3-CNF, the goal is to satisfy as many clauses as possible.
 
 3-CNF means that the formula \\(\mathcal{F}\\) consists of \\(m\\) conjuncted clauses using \\(n\\) literals. Each clause is a disjunction of exactly three literals. An example with \\(m=4\\) and \\(n=5\\):
 
@@ -30,11 +30,11 @@ Let's define a randomized algorithm.
 Each literal \\(l_i\\) is i.i.d. from the
 uniform distribution over \\(\\{True, False\\}\\). This turns every clause, and thereby the number of satisfied clauses \\(M\\) into a random variable.
 
-We observe that a clause is satisfied if any of is components, being either a literal or a negated literal, is \\(True\\). Hence it is \\(True\\) in all cases but the one in which all of its components are \\(False\\).
+We observe that a clause is satisfied if any of its components, being either a literal or a negated literal, is \\(True\\). Hence it is \\(True\\) in all cases but the one in which all of its components are \\(False\\).
 
 \\[\Pr[C_i] = 1 - \Pr[\text{all components are }False] = 1 - \frac{1}{2}^3 = \frac{7}{8}\\]
 
-We need no more but our dearest linearity of expectation to show that for every formula, we satisfy \\(\frac{7}{8}\\) of its clauses, _in expectaion_.
+We need no more but our dearest linearity of expectation to show that for every formula, we satisfy \\(\frac{7}{8}\\) of its clauses, _in expectation_.
 
 \\[\begin{aligned}
 \mathbb{E}[M] &= \mathbb{E}[\sum_{i=1}^m C_i] \\\

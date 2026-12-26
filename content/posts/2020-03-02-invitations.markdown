@@ -79,7 +79,7 @@ The red arrows indicate the direction in which we'd like to shift the randomized
 
 Note that in order to devise an adaptive strategy, we need to consecutively sample feedback. Hence candidates invitations are no longer i.i.d. but rather invited one after another, each possibly influencing all of the remaining candidates. 
 
-# Randomized 2: Update invitation propabilities \\(p_i\\)
+# Randomized 2: Update invitation probabilities \\(p_i\\)
 Given a \\(p\\) such that \\(p_1 = p\\) and \\(\delta > 0\\).
 ```
 for i = 1 to n:

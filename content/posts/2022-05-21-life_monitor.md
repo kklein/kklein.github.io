@@ -43,11 +43,11 @@ In light of the motivation described above, I tried to define relevant behaviors
 | Signal   | Type of data | Periodicity | Condition                                                                              |
 |----------|--------------|-------------|----------------------------------------------------------------------------------------|
 | Positive | Running      | Daily       | Have there been at least k days of running in a row?                                   |
-| Positive | Cycling      | Daily       | Has there been an run that made the cumulative yearly distance pass a 500km threshold? |
+| Positive | Cycling      | Daily       | Has there been a run that made the cumulative yearly distance pass a 500km threshold? |
 | Negative | Sleeping     | Weekly      | Has last week's average sleeping value been lower than the 40th percentile of values?  |
 | Positive | Eating       | Weekly      | Has last week's average eating value been higher than the 60th percentile of values?   |
 
-If a condition is met, it is translated into a text message and sent to me by means of a Telegram bot. This looks as follow:
+If a condition is met, it is translated into a text message and sent to me by means of a Telegram bot. This looks as follows:
 
 ![message org log](/imgs/life-monitor/msg-org.png)
 ![message streak](/imgs/life-monitor/streak.png)

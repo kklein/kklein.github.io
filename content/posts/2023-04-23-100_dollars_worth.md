@@ -43,7 +43,7 @@ On the other hand, the previous view relies on the assumption that we
 can and would trade time for money until the end of one's days.
 
 What seems more natural for me to do is to emphasize that, in a very simplified model of employment, one is renting out one's time
-until ones doesn't 'need' to anymore - ideally hoping that this is strictly before the moment
+until one doesn't 'need' to anymore - ideally hoping that this is strictly before the moment
 a respective national pension fund kicks in. After that point in time, one might still go
 after the very same activity but with a very different motivation: no longer trading time for
 money but rather just allocating time on what's best fun, most exciting, most rewarding. In
@@ -55,7 +55,7 @@ Bluntly put, the cost model for money becomes: By how much does spending a given
 delay the point in time of reaching the bliss of financial independence?
 
 Note that the answer to this question doesn't change whether one continues to receive income
-from employment or contracting after this point in time. This is a relevant since we are
+from employment or contracting after this point in time. This is relevant since we are
 talking about financial freedom, in a somewhat stark contrast to retirement. Also note that
 this approach assigns value to one's time in a way that immediately factors in cost of living.
 In contrast, the former, aspirational hourly wage model didn't. For example, deciding not to trade
@@ -148,7 +148,7 @@ c(H, \rho_i, e) &= e (1 + \rho_i)^{H}
 $$
 
 For example, if we expect to hit our savings goal in $H=10$ years, and we assume an annual
-return on invest $\rho_i=.05$, spending $e=100$ USD now will 'cost us' approximately 163 USD.
+return on investment $\rho_i=.05$, spending $e=100$ USD now will 'cost us' approximately 163 USD.
 Put differently, we need to increase our savings goal by 163 USD if we want to spend 100 USD
 right now.
 
@@ -162,7 +162,7 @@ We can now tie both previous pieces together. We know how much we save not consi
 additional expenditures and how an expenditure impacts our savings. In order to figure out
 for how long we need to save given additional expenditures, we can postulate that
 our achieved savings disregarding additional expenditures $f(...)$ minus the missed savings
-potential $c(...)$ should be equal the savings goal $g$.
+potential $c(...)$ should be equal to the savings goal $g$.
 
 $$ f(H) - c(H, e) = g$$
 
@@ -188,7 +188,7 @@ Okay, so we learned that
 1. Money now will be worth more money later.
 2. How much time money right now will save us at the end of our time in serfdom.
 
-This bares the question:
+This bears the question:
 
 ## How much is 100 USD in time, other than at 'the end' of our saving period?
 
@@ -199,17 +199,17 @@ we might ask the question of the value of a 100 USD bill we find on the street w
 The monetary return on investment will be the same - assuming parameters as in the example above, this will yield
 163 USD down the line.
 
-Yet, If we now ask the question of how much time we 'gain' the answer might vary. If we seek to simply seek
+Yet, if we now ask the question of how much time we 'gain' the answer might vary. If we simply seek to
 shorten the duration of saving - i.e. removing the time 'from the end' - the answer will remain more or less
 the same - modulo some slight asymmetry. But what if we are now considering to 'take off' some time somewhen
 between now and the reaching of financial freedom? Is 100 USD worth the same amount of time at time step $t$
-than at $t + \epsilon?
+than at $t + \epsilon$?
 
 No. But let's approach this one step at a time. Let's first ask the question of how much we save when taking
 a break from earning money of duration $\epsilon_t$ at an arbitrary point in time $t$ between the start
-and end of saving $H$. In order to answer this question, we can reuse $f$ from before and our savings period into in three sub-phases:
+and end of saving $H$. In order to answer this question, we can reuse $f$ from before and split our savings period into three sub-phases:
 
-| Phase      | time index                  |                                   Savings produces in this phase |
+| Phase      | time index                  |                                   Savings produced in this phase |
 |------------|-----------------------------|-----------------------------------------------------------------:|
 | Pre-break  | $0$ to $t$                  |                                                           $f(t)$ |
 | Break      | $H_{b}$ to $t + \epsilon_t$ |          $b=f(t)(-1 + (1 + \rho_i)^{\epsilon_t}) - \epsilon_t z$ |
@@ -230,7 +230,7 @@ $$
 
 Let's dissect this expression intuitively. The first term basically boils down to our usual savings computation
 for the duration that is left after the break. What's special is that we use an updated annual savings number
-- since we have already made a career up until our beak at time $t$. Our salary and therefore our annual saving
+- since we have already made a career up until our break at time $t$. Our salary and therefore our annual saving
 have increased.
 
 The second term expresses that we have made our usual savings $f(t)$ in the pre-break phase - yet, these
@@ -258,7 +258,7 @@ This can be answered - who would've guessed it - by framing it as an equation th
 Note that since we found the 100 USD now, they will - since we will of course invest them - compound over the
 entire time horizon. Therefore we reuse the compounding function $c$ from before.
 
-The following graph show solutions $\epsilon_t$ on the y-axis for varying $t$ on the x-axis. The $H$ was
+The following graph shows solutions $\epsilon_t$ on the y-axis for varying $t$ on the x-axis. The $H$ was
 chosen as ... in order to produce savings $g=...$.
 
 ![image](/imgs/savings/break.png)
@@ -280,19 +280,19 @@ on income from employment to sustain one's life.
 With that knowledge we tackled several questions:
 * For how much longer will we need to save if we spend 100 unaccounted for USD right now? (e.g. .35 days)
 * By how much do we need to increase our savings goal if we spend 100 unaccounted for USD right now? (e.g. 160 USD)
-* How much time could we 'take off from saving' (e.g. not work in employment) an at an arbitrary moment in time if we found 100
+* How much time could we 'take off from saving' (e.g. not work in employment) at an arbitrary moment in time if we found 100
   unaccounted for USD on the street right now? (e.g. .24 days right now, 0.28 days in 5 years and .35 days in 10 years, just before reaching our savings goal).
 
 Lastly, one could of course ask the question of how much time is worth in some other moment's time. Maybe some other time.
 
 [^0]:
-    I suppose that 'doing work' here means anything that takes time and is not substantially intrisically rewarding. Flipped around, this might mean that an employment activity might not
+    I suppose that 'doing work' here means anything that takes time and is not substantially intrinsically rewarding. Flipped around, this might mean that an employment activity might not
     necessarily be 'doing work'.
 
-[^1]: One can of course bake anything into an hourly rate and make define it relative to a point in time - this would then implicitly capture temporal developments.
+[^1]: One can of course bake anything into an hourly rate and define it relative to a point in time - this would then implicitly capture temporal developments.
 [^3]:
     Based on myself not finding a solution, WolframAlpha not finding a solution (something
     something absence of evidence isn't evidence of absence) and ChatGPT claiming that this cannot
     be solved analytically. Sadly I didn't find a proof for why this can't be solved. So, I don't
     really know.
-[^4] We assume that we don't move forward to a raise while taking a break.
+[^4]: We assume that we don't move forward to a raise while taking a break.

@@ -28,7 +28,7 @@ Peel and thinly slice the beet and arrange it on your plate. Place a large dollo
 
 Chop the hazelnuts in half and toast them in a dry pan until fragrant. 
 
-Coarsely chop some fresh mint and distribute in, along the hazelnuts, freely
+Coarsely chop some fresh mint and distribute it, along with the hazelnuts, freely
 on the labneh.
 
 Add a bit of freshly ground black pepper, sea salt and sumac. Drizzle over some tahini and

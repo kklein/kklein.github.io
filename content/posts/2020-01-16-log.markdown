@@ -42,7 +42,7 @@ def fn2(x):
 ### Option 2: write_to_log, log
 Trade-off equal (resp. symmetric) to option 1.
 
-### Option 2: write_to_log, convert_to_log
+### Option 3: write_to_log, convert_to_log
 - Double cumbersome
 - Solves goal 2
 - No hit and no confusion wrt goal 3

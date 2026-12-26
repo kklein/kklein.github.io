@@ -40,8 +40,8 @@ some conditional independencies.
 * In general, directed and undirected graph models can capture
 different conditional independencies; see the next section for more detail.
 
-Remember than any joint distribution can be expressed without the help of conditional independencies.
-This approach to leads to fully connected graph in Graphical Models.
+Remember that any joint distribution can be expressed without the help of conditional independencies.
+This approach leads to a fully connected graph in Graphical Models.
 ## Maps
 
 Having introduced the notions of both directed and undirected Graphical Models for representing joint distribution,
@@ -52,12 +52,12 @@ Let's define three types of 'maps' and illustrate how they interact with one ano
 variables \\(A, B, C\\).
 
 * D(ependency)-map: \\(A \not\perp B \| C\\) in distribution \\(\Rightarrow A \not\perp B \| C\\) in graph
-* I(ndepdence)-map: \\(A \not\perp B \| \\) in distribution \\(\Leftarrow A \not\perp B \| C\\) in graph
+* I(ndependence)-map: \\(A \not\perp B \| \\) in distribution \\(\Leftarrow A \not\perp B \| C\\) in graph
 * P(erfect) map: \\(A \not\perp B \| C\\) in distribution \\(\Leftrightarrow A \not\perp B \| C\\) in graph
 
 We previously made the statement that directed and undirected graphs can, a priori, capture
 different conditional independencies. This can be formalized by looking into the set of perfect maps
-of directed and undirected graphs respectively. Let's call the set of all perfects maps
+of directed and undirected graphs respectively. Let's call the set of all perfect maps
 \\(\mathcal{P}\\), the set of all perfect maps captured by directed graphs \\(P_{DG}\\) and
 \\(\mathcal{P}_{UG}\\) analogously. The relationship of said sets can be illustrated as follows:
 
@@ -79,7 +79,7 @@ A naive approach would go as follows: evaluate and marginalize the joint distrib
 \\[p(x_i') = \sum_{x_1'}\sum_{x_2'} \dots \sum_{x_{i-1}'}\sum_{x_{i+1}'} \dots \sum_{X_N'} p(x_1', x_2', \dots, x_{i-1}', x_i', x_{i+1}', \dots, x_{N}')\\]
 Assuming that every random variable is discrete and can take on \\(O(k)\\) many values, this approach leads to \\(O(k^N)\\) evaluations of the joint distribution.
 
-Leveraging the conditional independencies express through the MRF we can do much better. While we still rely on marginalization, we can do it in a more efficient way by rearranging sum terms.
+Leveraging the conditional independencies expressed through the MRF we can do much better. While we still rely on marginalization, we can do it in a more efficient way by rearranging sum terms.
 
 \\[p(x_i') = \frac{1}{Z} \sum_{x_1'}\sum_{x_2'} \psi_{1,2}(x_1', x_2') \sum_{x_3'}\psi_{2,3}(x_2', x_3') \sum_{x_4'}\psi_{3,4}(x_3', x_4') \dots  \sum_{x_N'} \psi_{N-1, N}(x_{N-1}', X_N')\\]
 with \\(Z\\) being a normalization term.
@@ -94,7 +94,7 @@ great literature, which will provide answers, yourself.
 ## Application: Image denoising
 
 ### Givens
-* An observed black-and white image \\(Y \in \\{-1, 1\\}^{N \times M}\\)
+* An observed black-and-white image \\(Y \in \\{-1, 1\\}^{N \times M}\\)
 
 ### Assumptions
 * The observed image \\(Y\\) is the result of an underlying 'true' image \\(X \in \\{-1, 1\\}^{N \times M}\\) suffering noise pollution.
@@ -106,19 +106,16 @@ great literature, which will provide answers, yourself.
     0 &\text{ with probability } 1 - p
     \end{cases}$$
 * The neighborhood of a pixel explains all of its variance. In other words, a pixel is independent
-of all non-adjacent pixel conditioned on all adjacent pixels.
+of all non-adjacent pixels conditioned on all adjacent pixels.
 
 ### Goal
 * Intuition: Reconstruct the underlying image \\(X_{ij}\\) by investigating the noisy observation \\(Y_{ij}\\).
-* Explicit: Generate \\(\hat{Y}\\) with \\(\sum_{ij} \|(Y_{ij} - \hat{Y_{ij}})\|\\) a small as possible.
+* Explicit: Generate \\(\hat{Y}\\) with \\(\sum_{ij} \|(Y_{ij} - \hat{Y_{ij}})\|\\) as small as possible.
 
 ### Model
 
 - Graph:
   ![probability updates](/imgs/mrf/mrf_graph.png)
-
-updating e
-updating every pixel 10 times. Again, the 'very pixel 10 times. Again, the '
 
   We observe that there are two types of edges in the graph:
   - edges between \\(X\\) and \\(Y\\), e.g. \\(X_{ij}\\) and \\(Y_{ij}\\)
@@ -155,7 +152,7 @@ necessarily converge to the global optimum.
     * \\(y_{i, j} := argmax_{\hat{y}_{i, j}} E(X, Y)\\)
 
 Note that the locality of this algorithm is thanks to \\(y_{i,j}\\)'s effect on \\(E\\) is limited to its neighborhood. In other words, the rest of the
-graph can be disregarded. This locality allows for convenient parallelization. Let's finish off with the looking into experiment results.
+graph can be disregarded. This locality allows for convenient parallelization. Let's finish off with looking into experiment results.
 
 * Experiment:
 

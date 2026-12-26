@@ -33,12 +33,12 @@ A pipeline of n steps constitutes of n-1 transforms and a final estimator.
 # Transform steps
 
 In order to define a transform step, `fit` and `transform` have to be implemented. Conventionally, this is
-achieved by inherting from sklearn's [TransformerMixin](https://scikit-learn.org/stable/modules/generated/sklearn.base.TransformerMixin.html).
+achieved by inheriting from sklearn's [TransformerMixin](https://scikit-learn.org/stable/modules/generated/sklearn.base.TransformerMixin.html).
 
 Given that the pipeline is fed a pandas dataframe, the following are examples
 of sequential transform step classes:
 
-1. Data-indepdent imputation.
+1. Data-independent imputation.
 ```python
 class DateImputer(TransformerMixin):
 

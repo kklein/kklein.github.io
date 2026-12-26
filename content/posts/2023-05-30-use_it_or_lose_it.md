@@ -26,7 +26,7 @@ asthma in the midst of a marathon preparation.
 
 An internal gatekeeper would mean that something inside of me sabotages the attempt of reaching said situation, either
 by preventing me from trying at all or by maintaining a certain reservation, suffocating true belief. An example
-of that could be wanting to work with on a topic, say Reinforcement Learning, thinking about a way to get there,
+of that could be wanting to work on a topic, say Reinforcement Learning, thinking about a way to get there,
 e.g. by working through a course on Reinforcement Learning, but then telling myself that this doesn't make any
 sense anyway since I haven't perfected my multivariate calculus skills - which Reinforcement Learning approaches
 might draw from.
@@ -45,7 +45,7 @@ inflate the gatekeeping effects, both internal and external.
 Concretely, I've found that at times, my enthusiasm about a topic is suddenly dampened by realizing that there are
 a couple of things I once knew, that are relevant and that I no longer
 know - a case of internal gatekeeping. In a way, I'm - in Stephen
-Covey's terminology - unncessarily shrinking my circle of influence.
+Covey's terminology - unnecessarily shrinking my circle of influence.
 
 Moreover, I've found that other people regularly rely on the assessment of knowledge of a person when deciding
 whether they would like to offer or obstruct an opportunity. The extent of this has been a surprise to me since
@@ -74,12 +74,12 @@ system which combined spaced repetition with feedback on how easy or
 hard it was to remember something. In particular, it relies
 on the SM2 algorithm, vaguely described
 [here](https://www.supermemo.com/en/blog/application-of-a-computer-to-improve-the-results-obtained-in-working-with-the-supermemo-method).
-Visudal explanations with code of various spaced repetition algorithms
+Visual explanations with code of various spaced repetition algorithms
 can be found on [Julien Sobczak's
 blog](https://www.juliensobczak.com/inspect/2022/05/30/anki-srs.html)
 
 There are of course many other flashcard systems, yet Anki is one of
-the few open-source projects in this space. Moreoever, it has lots
+the few open-source projects in this space. Moreover, it has lots
 of amazing features:
 * It supports LaTeX.
 * It supports audio and image files.
@@ -135,7 +135,7 @@ I version-control these csv files with `git` and host them in [this GitHub repos
 Naturally, anki expects these csv files to have a certain format. In order to automate
 the validation of this format, I build a [pre-commit](https://pre-commit.com/) hook, such that whenever I seek
 to commit an update to my flashcards, the csv files are validated for spelling errors
-and format violations. You can find this validation mechanisms in [this repository](https://github.com/kklein/anki-csv).
+and format violations. You can find this validation mechanism in [this repository](https://github.com/kklein/anki-csv).
 
 Once the csv files are created/updated and version controlled, I
 import them with Anki's macOS client. This client allows

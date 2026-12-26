@@ -40,7 +40,7 @@ beware not to add too much liquid though. Excess of liquid and subsequent soakin
 nemesis for quiche, imho. Depending on how sweet your figs are (or how bad your day has been) you might want
 to consider drizzling some extra honey on top.
 
-Place in the oven at around 220 degrees C until looking like a milion bucks.
+Place in the oven at around 220 degrees C until looking like a million bucks.
 
 ## Thoughts
 * Sprinkling some fresh thyme or rosemary into the red onions could have been interesting.
